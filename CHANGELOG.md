@@ -1,5 +1,11 @@
 # sv-router
 
+## 0.10.1
+
+### Patch Changes
+
+- 7ba2655: Export routes object for dynamic menu generation
+
 ## 0.10.0
 
 ### Minor Changes
